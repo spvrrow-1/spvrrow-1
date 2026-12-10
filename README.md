@@ -17,5 +17,6 @@ I am looking for a working student role in penetration testing in Munich from Ma
 
 ## Contact
 
-- [knaak.dev](https://knaak.dev)
+- [lucaknaak.com](https://lucaknaak.com)
+- Demos: [knaak.dev](https://knaak.dev)
 - [linkedin.com/in/luca-knaak](https://www.linkedin.com/in/luca-knaak)
